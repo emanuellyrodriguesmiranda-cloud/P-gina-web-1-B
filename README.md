@@ -1,1 +1,38 @@
 # P-gina-web-1-B
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+<body>
+<h1>Meu blog tech</h1>
+<p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+</body>
+</html>
+<style></style>
+header {
+
+}
+header {
+background-color: #183C63;
+}
+header {
+background-color: #183C63;
+color: #FFFFFF;
+}
+main {
+
+}
+main {
+background-color: #FFFFFF;
+}
+main {
+background-color: #FFFFFF;
+color: #183C63;
+}
+text-align: center;
+max-width: 800px;
+margin: 0 auto;
